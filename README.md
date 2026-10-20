@@ -21,6 +21,8 @@ The project covers the complete workflow of a time series forecasting problem, i
 - Visualize historical and forecasted stock prices.
 
 
+## Intern ID: CITS9105
+
 ## 📂 Dataset
 
 The dataset contains historical stock market data with the following columns:
